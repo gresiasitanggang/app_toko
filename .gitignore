@@ -1,0 +1,4 @@
+/vendor/
+/config/database.php
+.env
+*.log
